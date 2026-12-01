@@ -450,7 +450,7 @@
  {
   "id": "finance",
   "title": "Finance",
-  "blurb": "Data quality, real costs, risk of ruin and what luck looks like.",
+  "blurb": "Data quality, real costs, risk of ruin, walk-forward selection and what luck looks like.",
   "tools": [
    {
     "name": "ohlcvlint",
@@ -481,6 +481,12 @@
     "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard",
     "description": "Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it?",
     "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/strategy-graveyard\""
+   },
+   {
+    "name": "walkforward",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward",
+    "description": "Walk-forward selection test: does picking the best strategy variant on past data beat random picks out of sample?",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/walkforward\""
    }
   ]
  }

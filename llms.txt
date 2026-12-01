@@ -102,3 +102,4 @@
 - [slipcheck](https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck): Measure real slippage and fee cost of your fills with a bootstrap interval and check your backtest cost assumption
 - [ruinsim](https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim): Bootstrap your trade list: drawdown and risk of ruin by position size, with Kelly and block resampling
 - [strategy-graveyard](https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard): Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it?
+- [walkforward](https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward): Walk-forward selection test: does picking the best strategy variant on past data beat random picks out of sample?
