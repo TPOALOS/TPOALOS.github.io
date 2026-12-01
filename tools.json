@@ -75,7 +75,7 @@
    {
     "name": "cmdguard",
     "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard",
-    "description": "Allow, ask or deny shell commands proposed by an AI agent: a safety net and Claude Code PreToolUse hook, never runs the command",
+    "description": "Allow, ask or deny shell commands proposed by an AI agent: a safety net and PreToolUse hook for coding agents, never runs the command",
     "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/cmdguard\""
    },
    {
