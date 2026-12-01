@@ -1,0 +1,487 @@
+[
+ {
+  "id": "main",
+  "title": "Main projects",
+  "blurb": "Five projects with their own repositories.",
+  "tools": [
+   {
+    "name": "hostguard",
+    "url": "https://github.com/TPOALOS/hostguard",
+    "description": "Read-only hardening auditor for Linux and macOS: 76 checks, score, HTML report, drift detection, offline root audits",
+    "install": "pip install git+https://github.com/TPOALOS/hostguard"
+   },
+   {
+    "name": "detectlite",
+    "url": "https://github.com/TPOALOS/detectlite",
+    "description": "Sigma-compatible (subset) detection rule engine for local logs, with ATT&CK-mapped alerts and a tested starter ruleset",
+    "install": "pip install git+https://github.com/TPOALOS/detectlite"
+   },
+   {
+    "name": "backtestlint",
+    "url": "https://github.com/TPOALOS/backtestlint",
+    "description": "Find look-ahead bias and data leakage in Python backtest code: 14 AST-based rules, notebooks, SARIF",
+    "install": "pip install git+https://github.com/TPOALOS/backtestlint"
+   },
+   {
+    "name": "riskmetrics",
+    "url": "https://github.com/TPOALOS/riskmetrics",
+    "description": "Performance statistics with bootstrap intervals and multiple-testing corrections: deflated Sharpe, Holm, drawdowns",
+    "install": "pip install git+https://github.com/TPOALOS/riskmetrics"
+   },
+   {
+    "name": "edgelab",
+    "url": "https://github.com/TPOALOS/edgelab",
+    "description": "Trial ledger and honest edge report for trading ideas: counts every variant, tests a holdout, stresses costs",
+    "install": "pip install git+https://github.com/TPOALOS/edgelab"
+   }
+  ]
+ },
+ {
+  "id": "start",
+  "title": "Bigger tools",
+  "blurb": "Larger tools with their own documentation, kept in the toolbox repository.",
+  "tools": [
+   {
+    "name": "portlens",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/apps/portlens",
+    "description": "Defensive attack-surface scanner (nmap-style): scope guard, rate caps, banner/TLS checks, policy and scan diff",
+    "install": "git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/portlens"
+   },
+   {
+    "name": "pcaplens",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens",
+    "description": "Pure-Python pcap/pcapng analyzer: TCP reassembly, scan/beacon/DNS-tunnel/credential detectors, CTF stream tools",
+    "install": "git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/pcaplens"
+   },
+   {
+    "name": "ctfhost",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/apps/ctfhost",
+    "description": "Dependency-free platform for hosting your own CTF: scrypt auth, CSRF, dynamic scoring, first blood, scoreboard",
+    "install": "git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/ctfhost"
+   },
+   {
+    "name": "pocketledger",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/apps/pocketledger",
+    "description": "Private, local, dependency-free personal finance ledger: bank CSV import, budgets, subscription detection, net worth, loans, HTML reports",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=apps/pocketledger\""
+   }
+  ]
+ },
+ {
+  "id": "ai",
+  "title": "AI assistants and agents",
+  "blurb": "Keep an AI agent from doing damage, and keep hidden instructions and secrets out of what it reads.",
+  "tools": [
+   {
+    "name": "cmdguard",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard",
+    "description": "Allow, ask or deny shell commands proposed by an AI agent: a safety net and Claude Code PreToolUse hook, never runs the command",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/cmdguard\""
+   },
+   {
+    "name": "mcpaudit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit",
+    "description": "Audit MCP server configs for risky settings: literal secrets, unpinned npx downloads, shells, plain-http remotes, broad file access",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/mcpaudit\""
+   },
+   {
+    "name": "injectscan",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan",
+    "description": "Find hidden instructions aimed at AI assistants: invisible Unicode (decoded), hidden HTML, comments, padded text, encoded payloads",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/injectscan\""
+   },
+   {
+    "name": "ctxpack",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack",
+    "description": "Pack a project into one prompt-ready file for an AI assistant: respects .gitignore, leaves out secrets, redacts tokens, strips invisible Unicode",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/ctxpack\""
+   },
+   {
+    "name": "tokcount",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount",
+    "description": "Estimate tokens, context-window fit and cost for prompts, files and folders, offline; you supply model sizes and prices",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ai/tokcount\""
+   }
+  ]
+ },
+ {
+  "id": "ops",
+  "title": "Things that quietly break, until they cost you",
+  "blurb": "Backups, cron jobs, disks, certificates and expiry dates.",
+  "tools": [
+   {
+    "name": "backupcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck",
+    "description": "Check that your backups exist, are fresh, plausible and readable: age, size drop, archive and checksum verification",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/backupcheck\""
+   },
+   {
+    "name": "jobwatch",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch",
+    "description": "Notice when a cron job silently stops running: wrap the command, check later. Timeouts and overlap protection, no server",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/jobwatch\""
+   },
+   {
+    "name": "diskwatch",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch",
+    "description": "Warn before a disk is full: space and inode levels, days-until-full forecast, biggest items",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/diskwatch\""
+   },
+   {
+    "name": "expirywatch",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch",
+    "description": "Never miss an expiry date: passports, domains, certificates, insurance in one plain text file with warnings",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/expirywatch\""
+   },
+   {
+    "name": "certwatch",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch",
+    "description": "TLS certificate expiry checker for your own hosts, cron-friendly",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/certwatch\""
+   },
+   {
+    "name": "cronnext",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext",
+    "description": "Validate and explain cron expressions and list next run times, no dependencies",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/cronnext\""
+   },
+   {
+    "name": "dupefind",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind",
+    "description": "Find duplicate files by content and see the reclaimable space. Report only, deletes nothing",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=ops/dupefind\""
+   }
+  ]
+ },
+ {
+  "id": "privacy",
+  "title": "Privacy and leaks",
+  "blurb": "Photos, commits, logs, shell history, passwords and .env files.",
+  "tools": [
+   {
+    "name": "exifstrip",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip",
+    "description": "See and remove hidden photo metadata (GPS, camera serial, owner) from JPEG and PNG files; keeps colour profile and rotation",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/exifstrip\""
+   },
+   {
+    "name": "secretscan",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan",
+    "description": "Dependency-free scanner for leaked secrets in files or staged git changes, with baselines",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/secretscan\""
+   },
+   {
+    "name": "githook-guard",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard",
+    "description": "One-command pre-commit hook that blocks secrets, .env and key files, oversized files and personal e-mail commits",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/githook-guard\""
+   },
+   {
+    "name": "gitidentity-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit",
+    "description": "Find personal e-mail addresses leaked in git history across repos (read-only, stdlib-only Python)",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/gitidentity-audit\""
+   },
+   {
+    "name": "logscrub",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub",
+    "description": "Redact secrets, emails, IPs and tokens from logs before sharing them",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/logscrub\""
+   },
+   {
+    "name": "shellhist-scrub",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub",
+    "description": "Find and mask passwords, tokens and credentials typed into your zsh/bash history",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/shellhist-scrub\""
+   },
+   {
+    "name": "envdrift",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift",
+    "description": "Detect drift between .env.example and .env files without ever printing values",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/envdrift\""
+   },
+   {
+    "name": "pwlint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint",
+    "description": "Judge a password honestly and generate strong ones, offline: never prints or sends the password",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwlint\""
+   },
+   {
+    "name": "pwned-local",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/pwned-local",
+    "description": "Check passwords or SHA-1 hashes against a local HIBP-style sorted hash file with binary search, no network",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwned-local\""
+   },
+   {
+    "name": "pwhash-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/privacy/pwhash-audit",
+    "description": "Audit shadow, htpasswd and user:hash files for weak schemes, empty passwords, reuse and bad permissions, no cracking",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwhash-audit\""
+   }
+  ]
+ },
+ {
+  "id": "security",
+  "title": "Security checks for your own systems",
+  "blurb": "SSH, open ports, file integrity, HTTP headers, JWTs, phishing.",
+  "tools": [
+   {
+    "name": "listenwatch",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch",
+    "description": "See what is listening on your machine and who can reach it: flags risky exposed services and new listeners",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/listenwatch\""
+   },
+   {
+    "name": "sshcfg-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit",
+    "description": "Offline auditor for sshd_config and ssh client config with fix suggestions",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshcfg-audit\""
+   },
+   {
+    "name": "sshkey-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit",
+    "description": "Read-only audit of ~/.ssh: keys without passphrase, weak key types, loose permissions, risky authorized_keys",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshkey-audit\""
+   },
+   {
+    "name": "authlog-summary",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary",
+    "description": "Read-only SSH auth log summarizer: failed logins per IP, targeted users, odd successes",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/authlog-summary\""
+   },
+   {
+    "name": "fimcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck",
+    "description": "Simple file integrity monitor: SHA-256 baseline and change report",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/fimcheck\""
+   },
+   {
+    "name": "permaudit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/permaudit",
+    "description": "Read-only file permission auditor: world-writable, SUID, loose keys and .env files",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/permaudit\""
+   },
+   {
+    "name": "headercheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/headercheck",
+    "description": "Grade the HTTP security headers of a site you operate, with fixes",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/headercheck\""
+   },
+   {
+    "name": "jwtlint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint",
+    "description": "Offline JWT inspector that flags alg none, missing expiry and sensitive claims, without verifying signatures",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/jwtlint\""
+   },
+   {
+    "name": "mailtriage",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage",
+    "description": "Offline e-mail header triage: SPF/DKIM/DMARC, spoofing signs, relay path and a risk verdict",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/mailtriage\""
+   },
+   {
+    "name": "urlcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck",
+    "description": "Spot phishing signs in a URL without opening it: look-alike domains, @ tricks, obfuscated IPs",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/urlcheck\""
+   },
+   {
+    "name": "pathaudit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit",
+    "description": "Audit your PATH for current-dir hijack, writable or foreign-owned dirs, symlinks, duplicates and shadowed commands",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/pathaudit\""
+   },
+   {
+    "name": "symlinkcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck",
+    "description": "Scan a directory tree for dangling, escaping, looping and sensitive-target symlinks without following them",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/symlinkcheck\""
+   },
+   {
+    "name": "sudoers-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit",
+    "description": "Lint sudoers files for NOPASSWD:ALL, broad rules, wildcards, shell-escape commands and risky Defaults",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/sudoers-audit\""
+   },
+   {
+    "name": "elfcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/elfcheck",
+    "description": "checksec-style ELF hardening checker (PIE, NX, RELRO, canary, FORTIFY, RPATH) that never executes anything",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/elfcheck\""
+   },
+   {
+    "name": "iocgrep",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep",
+    "description": "Scan logs and files for IOCs (IPs, CIDRs, domains, URLs, hashes), defang-aware, with file hashing and --json",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/iocgrep\""
+   }
+  ]
+ },
+ {
+  "id": "cloud",
+  "title": "Cloud, APIs and DNS",
+  "blurb": "Terraform plans, IAM policies, OpenAPI specs and DNS zone files.",
+  "tools": [
+   {
+    "name": "planguard",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard",
+    "description": "Report risky Terraform plan changes before apply: destroy/replace of critical resources, open ports, public S3, encryption off",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/planguard\""
+   },
+   {
+    "name": "iamlint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint",
+    "description": "Offline linter for AWS IAM, S3, KMS and SQS policy JSON: wildcards, public principals, PassRole, privilege-escalation combos",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/iamlint\""
+   },
+   {
+    "name": "apispec-lint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/cloud/apispec-lint",
+    "description": "Security lint of OpenAPI 3.x and Swagger 2.0 JSON specs: http servers, missing auth, weak OAuth, sensitive fields",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/apispec-lint\""
+   },
+   {
+    "name": "zonelint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint",
+    "description": "Offline lint of BIND DNS zone files: SOA/NS sanity, CNAME conflicts, SPF/DMARC/CAA, takeover-prone targets",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/zonelint\""
+   }
+  ]
+ },
+ {
+  "id": "web",
+  "title": "Web servers and e-mail",
+  "blurb": "nginx configs, cookies, SPF, DKIM and DMARC.",
+  "tools": [
+   {
+    "name": "nginxcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck",
+    "description": "Lint nginx configs for TLS weaknesses, missing headers, alias traversal and proxy_pass SSRF smells",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=web/nginxcheck\""
+   },
+   {
+    "name": "cookiecheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck",
+    "description": "Offline lint of Set-Cookie headers, HTTP responses and HAR files: missing flags, prefix violations, broad Domain",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=web/cookiecheck\""
+   },
+   {
+    "name": "mailauth-lint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint",
+    "description": "Offline linter for SPF, DMARC and DKIM DNS record text: lookup limits, weak policy, short keys",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=web/mailauth-lint\""
+   },
+   {
+    "name": "dmarc-report",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report",
+    "description": "Summarise DMARC aggregate report XML (also .gz/.zip) offline: per-source alignment, failing senders, pass rate",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=web/dmarc-report\""
+   }
+  ]
+ },
+ {
+  "id": "files",
+  "title": "Untrusted files",
+  "blurb": "Archives, spreadsheets and source code that may be hostile.",
+  "tools": [
+   {
+    "name": "zipcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck",
+    "description": "Inspect zip/tar archives for zip-slip, hostile links, special files, setuid and bombs without extracting",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=files/zipcheck\""
+   },
+   {
+    "name": "csvguard",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/files/csvguard",
+    "description": "Scan CSV/TSV for spreadsheet formula injection with cell coordinates; writes an atomic sanitized copy",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=files/csvguard\""
+   },
+   {
+    "name": "trojansrc",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc",
+    "description": "Scan source files for Trojan Source attacks: bidi controls, invisible characters, homoglyph identifiers",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=files/trojansrc\""
+   }
+  ]
+ },
+ {
+  "id": "dev",
+  "title": "Developer hygiene",
+  "blurb": "Repositories, CI workflows, Dockerfiles and requirements files.",
+  "tools": [
+   {
+    "name": "repolint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/repolint",
+    "description": "Is this project ready to share? Offline checklist for README, licence, tracked secrets, tests, CI and broken README links",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/repolint\""
+   },
+   {
+    "name": "gha-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit",
+    "description": "Offline security auditor for GitHub Actions workflows: unpinned actions, script injection, risky triggers",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/gha-audit\""
+   },
+   {
+    "name": "dockerfile-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit",
+    "description": "Offline security linter for Dockerfiles: root user, unpinned images, baked-in secrets, curl|sh",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/dockerfile-audit\""
+   },
+   {
+    "name": "reqpin",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin",
+    "description": "Supply-chain audit for pip requirements files: unpinned versions, missing hashes, typosquat lookalikes",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/reqpin\""
+   },
+   {
+    "name": "npmscan",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/npmscan",
+    "description": "Offline audit of package.json and npm lockfiles for install scripts, git/http deps, odd registries, typosquats",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/npmscan\""
+   },
+   {
+    "name": "signcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/dev/signcheck",
+    "description": "Audit git commit-signing hygiene: signature status, unsigned merges, identity/date mismatches, CI exit codes",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=dev/signcheck\""
+   }
+  ]
+ },
+ {
+  "id": "finance",
+  "title": "Finance",
+  "blurb": "Data quality, real costs, risk of ruin and what luck looks like.",
+  "tools": [
+   {
+    "name": "ohlcvlint",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint",
+    "description": "Lint OHLCV price data for bad bars, duplicates, gaps, unadjusted splits, spikes and stale prices",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/ohlcvlint\""
+   },
+   {
+    "name": "costmap",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/costmap",
+    "description": "Map net Sharpe across transaction costs and volatility regimes with no look-ahead labels",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/costmap\""
+   },
+   {
+    "name": "slipcheck",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck",
+    "description": "Measure real slippage and fee cost of your fills with a bootstrap interval and check your backtest cost assumption",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/slipcheck\""
+   },
+   {
+    "name": "ruinsim",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim",
+    "description": "Bootstrap your trade list: drawdown and risk of ruin by position size, with Kelly and block resampling",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/ruinsim\""
+   },
+   {
+    "name": "strategy-graveyard",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard",
+    "description": "Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it?",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=finance/strategy-graveyard\""
+   }
+  ]
+ }
+]
