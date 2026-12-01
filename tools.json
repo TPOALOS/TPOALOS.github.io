@@ -19,7 +19,7 @@
    {
     "name": "backtestlint",
     "url": "https://github.com/TPOALOS/backtestlint",
-    "description": "Find look-ahead bias and data leakage in Python backtest code: 14 AST-based rules, notebooks, SARIF",
+    "description": "Find look-ahead bias and data leakage in Python backtest code: 15 AST-based rules, notebooks, SARIF, pre-commit and GitHub Action",
     "install": "pip install git+https://github.com/TPOALOS/backtestlint"
    },
    {
