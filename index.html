@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TPOALOS: small, sharp command-line tools in pure Python</title>
+<title>TPOALOS</title>
 <meta name="description" content="71 small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, security audits, personal finance. Plus 4 macOS apps in Swift. Open source, MIT licensed.">
 <link rel="canonical" href="https://tpoalos.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TPOALOS: small, sharp command-line tools">
+<meta property="og:title" content="TPOALOS">
 <meta property="og:description" content="71 small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, security audits, personal finance. Plus 4 macOS apps in Swift. Open source, MIT licensed.">
 <meta property="og:url" content="https://tpoalos.github.io/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="TPOALOS: small, sharp command-line tools">
+<meta name="twitter:title" content="TPOALOS">
 <meta name="twitter:description" content="71 small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, security audits, personal finance. Plus 4 macOS apps in Swift. Open source, MIT licensed.">
 <meta name="color-scheme" content="light dark">
 <script type="application/ld+json">
@@ -1224,143 +1224,147 @@
 }
 </script>
 <style>
-:root{--bg:#fafaf7;--fg:#16191d;--muted:#5d646b;--card:#fff;--line:#dcded6;--accent:#0f766e;--code:#f1f3ee}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1317;--fg:#e8eaed;--muted:#9aa3ad;--card:#171c22;--line:#2a3139;--accent:#5eead4;--code:#10151a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-a{color:var(--accent)}main,header,footer{max-width:1040px;margin:0 auto;padding:0 18px}
-header{padding-top:56px;padding-bottom:12px}h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 10px}
-.lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 18px}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.facts li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
-nav.jump{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-h2{font-size:24px;margin:44px 0 4px}.blurb{color:var(--muted);margin:0 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-.card h3{margin:0 0 4px;font-size:18px}.card p{margin:0 0 10px;color:var(--muted);font-size:15px}
-pre{margin:0;background:var(--code);border-radius:8px;padding:8px 10px;font-size:12.5px;white-space:pre-wrap;word-break:break-all}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.principles{margin:12px 0 0;padding-left:20px}footer{padding-top:36px;padding-bottom:48px;color:var(--muted);font-size:14px}
+:root{--bg:#fcfcfb;--ink:#161616;--soft:#6b6b69;--line:#e6e6e3;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0f;--ink:#ededeb;--soft:#8f8f8c;--line:#262627}}
+*{box-sizing:border-box}
+html{scroll-padding-top:40px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:1000px;margin:0 auto;padding:0 28px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+header{padding:clamp(72px,14vw,150px) 0 clamp(56px,10vw,104px)}
+h1{margin:0 0 18px;font:400 clamp(44px,8vw,80px)/1 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.025em}
+header p{margin:0;max-width:34em;color:var(--soft);font-size:18px;text-wrap:pretty}
+section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 40px;padding:26px 0 44px;border-top:1px solid var(--line)}
+h2{margin:0;padding-top:9px;font-size:14px;font-weight:400;line-height:1.5;color:var(--soft)}
+h2 small{display:block;font-size:13px;opacity:.85}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 28px;padding:8px 0}
+li a{font-weight:500;overflow-wrap:anywhere}
+li span{color:var(--soft);font-size:15px;line-height:1.5;text-wrap:pretty}
+li:target{box-shadow:-16px 0 0 var(--bg),-18px 0 0 var(--ink)}
+#main a{font:400 23px/1.25 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.01em}
+#main li{padding:12px 0;align-items:baseline}
+#main h2{padding-top:17px}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;padding:30px 0 72px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer p{margin:0;flex:1 1 24em}
+@media (max-width:760px){section{grid-template-columns:minmax(0,1fr);padding:22px 0 30px}h2,#main h2{padding:0 0 10px}}
+@media (max-width:520px){.page{padding:0 20px}li,#main li{grid-template-columns:minmax(0,1fr);gap:2px;padding:10px 0}li:target{box-shadow:-10px 0 0 var(--bg),-12px 0 0 var(--ink)}}
 </style>
 </head>
 <body>
+<div class="page">
 <header>
-<h1>Small, sharp command-line tools.</h1>
-<p class="lead">Each one solves a single real problem, in pure Python with no dependencies: nothing to install, nothing to audit, nothing that phones home. They check, warn and report; none of them attacks anything.</p>
-<ul class="facts"><li>71 tools</li><li>4 macOS apps</li><li>0 dependencies</li><li>tools tested in CI on Linux</li><li>MIT</li></ul>
-<nav class="jump" aria-label="Sections"><a href="#main">Main projects</a> <a href="#macos">macOS apps</a> <a href="#start">Bigger tools</a> <a href="#ai">AI assistants and agents</a> <a href="#ops">Things that quietly break</a> <a href="#privacy">Privacy and leaks</a> <a href="#security">Security checks for your own systems</a> <a href="#cloud">Cloud</a> <a href="#web">Web servers and e-mail</a> <a href="#files">Untrusted files</a> <a href="#dev">Developer hygiene</a> <a href="#finance">Finance</a></nav>
+<h1>TPOALOS</h1>
+<p>Security and quant tools in plain Python, macOS apps in plain Swift. No dependencies, no telemetry.</p>
 </header>
 <main>
-<section id="main"><h2>Main projects</h2><p class="blurb">Six projects with their own repositories.</p><div class="grid">
-<article class="card" id="huntrange"><h3><a href="https://github.com/TPOALOS/huntrange">huntrange</a></h3><p>Offline blue-team range: investigate made-up incidents in realistic logs, then write detection rules graded on days you have not seen</p><pre><code>pip install git+https://github.com/TPOALOS/huntrange</code></pre></article>
-<article class="card" id="hostguard"><h3><a href="https://github.com/TPOALOS/hostguard">hostguard</a></h3><p>Read-only hardening auditor for Linux and macOS: 76 checks, score, HTML report, drift detection, offline root audits</p><pre><code>pip install git+https://github.com/TPOALOS/hostguard</code></pre></article>
-<article class="card" id="detectlite"><h3><a href="https://github.com/TPOALOS/detectlite">detectlite</a></h3><p>Sigma-compatible (subset) detection rule engine for local logs, with ATT&amp;CK-mapped alerts and a tested starter ruleset</p><pre><code>pip install git+https://github.com/TPOALOS/detectlite</code></pre></article>
-<article class="card" id="backtestlint"><h3><a href="https://github.com/TPOALOS/backtestlint">backtestlint</a></h3><p>Find look-ahead bias and data leakage in Python backtest code: 15 AST-based rules, notebooks, SARIF, pre-commit and GitHub Action</p><pre><code>pip install git+https://github.com/TPOALOS/backtestlint</code></pre></article>
-<article class="card" id="riskmetrics"><h3><a href="https://github.com/TPOALOS/riskmetrics">riskmetrics</a></h3><p>Performance statistics with bootstrap intervals and multiple-testing corrections: deflated Sharpe, Holm, drawdowns</p><pre><code>pip install git+https://github.com/TPOALOS/riskmetrics</code></pre></article>
-<article class="card" id="edgelab"><h3><a href="https://github.com/TPOALOS/edgelab">edgelab</a></h3><p>Trial ledger and honest edge report for trading ideas: counts every variant, tests a holdout, stresses costs</p><pre><code>pip install git+https://github.com/TPOALOS/edgelab</code></pre></article>
-</div></section>
-<section id="macos"><h2>macOS apps</h2><p class="blurb">Small apps in plain Swift, as a DMG or to build yourself. Early previews, not notarised by Apple.</p><div class="grid">
-<article class="card" id="NotchPlay"><h3><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay">NotchPlay</a></h3><p>Shows the song that is playing around the MacBook notch, for Spotify and Apple Music</p><pre><code>open https://github.com/TPOALOS/macos-custom-apps/releases</code></pre></article>
-<article class="card" id="SpeakType"><h3><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype">SpeakType</a></h3><p>Dictate into any app; speech is recognised on the Mac and never sent to a server</p><pre><code>open https://github.com/TPOALOS/macos-custom-apps/releases</code></pre></article>
-<article class="card" id="ClipShelf"><h3><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf">ClipShelf</a></h3><p>The last 30 texts you copied, kept in memory only</p><pre><code>open https://github.com/TPOALOS/macos-custom-apps/releases</code></pre></article>
-<article class="card" id="StayUp"><h3><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup">StayUp</a></h3><p>Keeps the Mac awake for a while, and stops when the battery is low</p><pre><code>open https://github.com/TPOALOS/macos-custom-apps/releases</code></pre></article>
-</div></section>
-<section id="start"><h2>Bigger tools</h2><p class="blurb">Larger tools with their own documentation, kept in the toolbox repository.</p><div class="grid">
-<article class="card" id="portlens"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/portlens">portlens</a></h3><p>Defensive attack-surface scanner (nmap-style): scope guard, rate caps, banner/TLS checks, policy and scan diff</p><pre><code>git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/portlens</code></pre></article>
-<article class="card" id="pcaplens"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens">pcaplens</a></h3><p>Pure-Python pcap/pcapng analyzer: TCP reassembly, scan/beacon/DNS-tunnel/credential detectors, CTF stream tools</p><pre><code>git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/pcaplens</code></pre></article>
-<article class="card" id="ctfhost"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/ctfhost">ctfhost</a></h3><p>Dependency-free platform for hosting your own CTF: scrypt auth, CSRF, dynamic scoring, first blood, scoreboard</p><pre><code>git clone https://github.com/TPOALOS/toolbox  # then: cd toolbox/apps/ctfhost</code></pre></article>
-<article class="card" id="pocketledger"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/pocketledger">pocketledger</a></h3><p>Private, local, dependency-free personal finance ledger: bank CSV import, budgets, subscription detection, net worth, loans, HTML reports</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=apps/pocketledger"</code></pre></article>
-</div></section>
-<section id="ai"><h2>AI assistants and agents</h2><p class="blurb">Keep an AI agent from doing damage, and keep hidden instructions and secrets out of what it reads.</p><div class="grid">
-<article class="card" id="cmdguard"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard">cmdguard</a></h3><p>Allow, ask or deny shell commands proposed by an AI agent: a safety net and PreToolUse hook for coding agents, never runs the command</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ai/cmdguard"</code></pre></article>
-<article class="card" id="mcpaudit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit">mcpaudit</a></h3><p>Audit MCP server configs for risky settings: literal secrets, unpinned npx downloads, shells, plain-http remotes, broad file access</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ai/mcpaudit"</code></pre></article>
-<article class="card" id="injectscan"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan">injectscan</a></h3><p>Find hidden instructions aimed at AI assistants: invisible Unicode (decoded), hidden HTML, comments, padded text, encoded payloads</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ai/injectscan"</code></pre></article>
-<article class="card" id="ctxpack"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack">ctxpack</a></h3><p>Pack a project into one prompt-ready file for an AI assistant: respects .gitignore, leaves out secrets, redacts tokens, strips invisible Unicode</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ai/ctxpack"</code></pre></article>
-<article class="card" id="tokcount"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount">tokcount</a></h3><p>Estimate tokens, context-window fit and cost for prompts, files and folders, offline; you supply model sizes and prices</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ai/tokcount"</code></pre></article>
-</div></section>
-<section id="ops"><h2>Things that quietly break, until they cost you</h2><p class="blurb">Backups, cron jobs, disks, certificates and expiry dates.</p><div class="grid">
-<article class="card" id="backupcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck">backupcheck</a></h3><p>Check that your backups exist, are fresh, plausible and readable: age, size drop, archive and checksum verification</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/backupcheck"</code></pre></article>
-<article class="card" id="jobwatch"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch">jobwatch</a></h3><p>Notice when a cron job silently stops running: wrap the command, check later. Timeouts and overlap protection, no server</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/jobwatch"</code></pre></article>
-<article class="card" id="diskwatch"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch">diskwatch</a></h3><p>Warn before a disk is full: space and inode levels, days-until-full forecast, biggest items</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/diskwatch"</code></pre></article>
-<article class="card" id="expirywatch"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch">expirywatch</a></h3><p>Never miss an expiry date: passports, domains, certificates, insurance in one plain text file with warnings</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/expirywatch"</code></pre></article>
-<article class="card" id="certwatch"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch">certwatch</a></h3><p>TLS certificate expiry checker for your own hosts, cron-friendly</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/certwatch"</code></pre></article>
-<article class="card" id="cronnext"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext">cronnext</a></h3><p>Validate and explain cron expressions and list next run times, no dependencies</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/cronnext"</code></pre></article>
-<article class="card" id="dupefind"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind">dupefind</a></h3><p>Find duplicate files by content and see the reclaimable space. Report only, deletes nothing</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=ops/dupefind"</code></pre></article>
-</div></section>
-<section id="privacy"><h2>Privacy and leaks</h2><p class="blurb">Photos, commits, logs, shell history, passwords and .env files.</p><div class="grid">
-<article class="card" id="exifstrip"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip">exifstrip</a></h3><p>See and remove hidden photo metadata (GPS, camera serial, owner) from JPEG and PNG files; keeps colour profile and rotation</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/exifstrip"</code></pre></article>
-<article class="card" id="secretscan"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan">secretscan</a></h3><p>Dependency-free scanner for leaked secrets in files or staged git changes, with baselines</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/secretscan"</code></pre></article>
-<article class="card" id="githook-guard"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard">githook-guard</a></h3><p>One-command pre-commit hook that blocks secrets, .env and key files, oversized files and personal e-mail commits</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/githook-guard"</code></pre></article>
-<article class="card" id="gitidentity-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit">gitidentity-audit</a></h3><p>Find personal e-mail addresses leaked in git history across repos (read-only, stdlib-only Python)</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/gitidentity-audit"</code></pre></article>
-<article class="card" id="logscrub"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub">logscrub</a></h3><p>Redact secrets, emails, IPs and tokens from logs before sharing them</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/logscrub"</code></pre></article>
-<article class="card" id="shellhist-scrub"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub">shellhist-scrub</a></h3><p>Find and mask passwords, tokens and credentials typed into your zsh/bash history</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/shellhist-scrub"</code></pre></article>
-<article class="card" id="envdrift"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift">envdrift</a></h3><p>Detect drift between .env.example and .env files without ever printing values</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/envdrift"</code></pre></article>
-<article class="card" id="pwlint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint">pwlint</a></h3><p>Judge a password honestly and generate strong ones, offline: never prints or sends the password</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwlint"</code></pre></article>
-<article class="card" id="pwned-local"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwned-local">pwned-local</a></h3><p>Check passwords or SHA-1 hashes against a local HIBP-style sorted hash file with binary search, no network</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwned-local"</code></pre></article>
-<article class="card" id="pwhash-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwhash-audit">pwhash-audit</a></h3><p>Audit shadow, htpasswd and user:hash files for weak schemes, empty passwords, reuse and bad permissions, no cracking</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwhash-audit"</code></pre></article>
-</div></section>
-<section id="security"><h2>Security checks for your own systems</h2><p class="blurb">SSH, open ports, file integrity, HTTP headers, JWTs, phishing.</p><div class="grid">
-<article class="card" id="listenwatch"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch">listenwatch</a></h3><p>See what is listening on your machine and who can reach it: flags risky exposed services and new listeners</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/listenwatch"</code></pre></article>
-<article class="card" id="sshcfg-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit">sshcfg-audit</a></h3><p>Offline auditor for sshd_config and ssh client config with fix suggestions</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshcfg-audit"</code></pre></article>
-<article class="card" id="sshkey-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit">sshkey-audit</a></h3><p>Read-only audit of ~/.ssh: keys without passphrase, weak key types, loose permissions, risky authorized_keys</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshkey-audit"</code></pre></article>
-<article class="card" id="authlog-summary"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary">authlog-summary</a></h3><p>Read-only SSH auth log summarizer: failed logins per IP, targeted users, odd successes</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/authlog-summary"</code></pre></article>
-<article class="card" id="fimcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck">fimcheck</a></h3><p>Simple file integrity monitor: SHA-256 baseline and change report</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/fimcheck"</code></pre></article>
-<article class="card" id="permaudit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/permaudit">permaudit</a></h3><p>Read-only file permission auditor: world-writable, SUID, loose keys and .env files</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/permaudit"</code></pre></article>
-<article class="card" id="headercheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/headercheck">headercheck</a></h3><p>Grade the HTTP security headers of a site you operate, with fixes</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/headercheck"</code></pre></article>
-<article class="card" id="jwtlint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint">jwtlint</a></h3><p>Offline JWT inspector that flags alg none, missing expiry and sensitive claims, without verifying signatures</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/jwtlint"</code></pre></article>
-<article class="card" id="mailtriage"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage">mailtriage</a></h3><p>Offline e-mail header triage: SPF/DKIM/DMARC, spoofing signs, relay path and a risk verdict</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/mailtriage"</code></pre></article>
-<article class="card" id="urlcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck">urlcheck</a></h3><p>Spot phishing signs in a URL without opening it: look-alike domains, @ tricks, obfuscated IPs</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/urlcheck"</code></pre></article>
-<article class="card" id="pathaudit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit">pathaudit</a></h3><p>Audit your PATH for current-dir hijack, writable or foreign-owned dirs, symlinks, duplicates and shadowed commands</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/pathaudit"</code></pre></article>
-<article class="card" id="symlinkcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck">symlinkcheck</a></h3><p>Scan a directory tree for dangling, escaping, looping and sensitive-target symlinks without following them</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/symlinkcheck"</code></pre></article>
-<article class="card" id="sudoers-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit">sudoers-audit</a></h3><p>Lint sudoers files for NOPASSWD:ALL, broad rules, wildcards, shell-escape commands and risky Defaults</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/sudoers-audit"</code></pre></article>
-<article class="card" id="elfcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/elfcheck">elfcheck</a></h3><p>checksec-style ELF hardening checker (PIE, NX, RELRO, canary, FORTIFY, RPATH) that never executes anything</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/elfcheck"</code></pre></article>
-<article class="card" id="iocgrep"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep">iocgrep</a></h3><p>Scan logs and files for IOCs (IPs, CIDRs, domains, URLs, hashes), defang-aware, with file hashing and --json</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/iocgrep"</code></pre></article>
-<article class="card" id="systemd-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/security/systemd-audit">systemd-audit</a></h3><p>Lint systemd service files offline: root services, missing sandboxing, plain-text secrets, programs in /tmp, risky capabilities</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=security/systemd-audit"</code></pre></article>
-</div></section>
-<section id="cloud"><h2>Cloud, APIs and DNS</h2><p class="blurb">Terraform plans, IAM policies, OpenAPI specs and DNS zone files.</p><div class="grid">
-<article class="card" id="planguard"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard">planguard</a></h3><p>Report risky Terraform plan changes before apply: destroy/replace of critical resources, open ports, public S3, encryption off</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/planguard"</code></pre></article>
-<article class="card" id="iamlint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint">iamlint</a></h3><p>Offline linter for AWS IAM, S3, KMS and SQS policy JSON: wildcards, public principals, PassRole, privilege-escalation combos</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/iamlint"</code></pre></article>
-<article class="card" id="apispec-lint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/apispec-lint">apispec-lint</a></h3><p>Security lint of OpenAPI 3.x and Swagger 2.0 JSON specs: http servers, missing auth, weak OAuth, sensitive fields</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/apispec-lint"</code></pre></article>
-<article class="card" id="zonelint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint">zonelint</a></h3><p>Offline lint of BIND DNS zone files: SOA/NS sanity, CNAME conflicts, SPF/DMARC/CAA, takeover-prone targets</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=cloud/zonelint"</code></pre></article>
-</div></section>
-<section id="web"><h2>Web servers and e-mail</h2><p class="blurb">nginx configs, cookies, SPF, DKIM and DMARC.</p><div class="grid">
-<article class="card" id="nginxcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck">nginxcheck</a></h3><p>Lint nginx configs for TLS weaknesses, missing headers, alias traversal and proxy_pass SSRF smells</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=web/nginxcheck"</code></pre></article>
-<article class="card" id="cookiecheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck">cookiecheck</a></h3><p>Offline lint of Set-Cookie headers, HTTP responses and HAR files: missing flags, prefix violations, broad Domain</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=web/cookiecheck"</code></pre></article>
-<article class="card" id="mailauth-lint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint">mailauth-lint</a></h3><p>Offline linter for SPF, DMARC and DKIM DNS record text: lookup limits, weak policy, short keys</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=web/mailauth-lint"</code></pre></article>
-<article class="card" id="dmarc-report"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report">dmarc-report</a></h3><p>Summarise DMARC aggregate report XML (also .gz/.zip) offline: per-source alignment, failing senders, pass rate</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=web/dmarc-report"</code></pre></article>
-</div></section>
-<section id="files"><h2>Untrusted files</h2><p class="blurb">Archives, spreadsheets and source code that may be hostile.</p><div class="grid">
-<article class="card" id="zipcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck">zipcheck</a></h3><p>Inspect zip/tar archives for zip-slip, hostile links, special files, setuid and bombs without extracting</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=files/zipcheck"</code></pre></article>
-<article class="card" id="csvguard"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/files/csvguard">csvguard</a></h3><p>Scan CSV/TSV for spreadsheet formula injection with cell coordinates; writes an atomic sanitized copy</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=files/csvguard"</code></pre></article>
-<article class="card" id="trojansrc"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc">trojansrc</a></h3><p>Scan source files for Trojan Source attacks: bidi controls, invisible characters, homoglyph identifiers</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=files/trojansrc"</code></pre></article>
-</div></section>
-<section id="dev"><h2>Developer hygiene</h2><p class="blurb">Repositories, CI workflows, Dockerfiles and requirements files.</p><div class="grid">
-<article class="card" id="repolint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/repolint">repolint</a></h3><p>Is this project ready to share? Offline checklist for README, licence, tracked secrets, tests, CI and broken README links</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/repolint"</code></pre></article>
-<article class="card" id="gha-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit">gha-audit</a></h3><p>Offline security auditor for GitHub Actions workflows: unpinned actions, script injection, risky triggers</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/gha-audit"</code></pre></article>
-<article class="card" id="dockerfile-audit"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit">dockerfile-audit</a></h3><p>Offline security linter for Dockerfiles: root user, unpinned images, baked-in secrets, curl|sh</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/dockerfile-audit"</code></pre></article>
-<article class="card" id="reqpin"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin">reqpin</a></h3><p>Supply-chain audit for pip requirements files: unpinned versions, missing hashes, typosquat lookalikes</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/reqpin"</code></pre></article>
-<article class="card" id="npmscan"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/npmscan">npmscan</a></h3><p>Offline audit of package.json and npm lockfiles for install scripts, git/http deps, odd registries, typosquats</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/npmscan"</code></pre></article>
-<article class="card" id="signcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/signcheck">signcheck</a></h3><p>Audit git commit-signing hygiene: signature status, unsigned merges, identity/date mismatches, CI exit codes</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=dev/signcheck"</code></pre></article>
-</div></section>
-<section id="finance"><h2>Finance</h2><p class="blurb">Data quality, real costs, risk of ruin, walk-forward selection and what luck looks like.</p><div class="grid">
-<article class="card" id="ohlcvlint"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint">ohlcvlint</a></h3><p>Lint OHLCV price data for bad bars, duplicates, gaps, unadjusted splits, spikes and stale prices</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/ohlcvlint"</code></pre></article>
-<article class="card" id="costmap"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/costmap">costmap</a></h3><p>Map net Sharpe across transaction costs and volatility regimes with no look-ahead labels</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/costmap"</code></pre></article>
-<article class="card" id="slipcheck"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck">slipcheck</a></h3><p>Measure real slippage and fee cost of your fills with a bootstrap interval and check your backtest cost assumption</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/slipcheck"</code></pre></article>
-<article class="card" id="ruinsim"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim">ruinsim</a></h3><p>Bootstrap your trade list: drawdown and risk of ruin by position size, with Kelly and block resampling</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/ruinsim"</code></pre></article>
-<article class="card" id="strategy-graveyard"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard">strategy-graveyard</a></h3><p>Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it?</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/strategy-graveyard"</code></pre></article>
-<article class="card" id="walkforward"><h3><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward">walkforward</a></h3><p>Walk-forward selection test: does picking the best strategy variant on past data beat random picks out of sample?</p><pre><code>pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=finance/walkforward"</code></pre></article>
-</div></section>
-<section id="principles">
-<h2>How they are built</h2>
-<ul class="principles">
-<li><strong>Zero dependencies.</strong> Python's standard library only.</li>
-<li><strong>Read-only by default.</strong> When a tool can change something it previews first, keeps a backup or writes a copy, and never deletes on its own.</li>
-<li><strong>Honest about limits.</strong> These are checks, not oracles: a clean result means "nothing found", never "proven safe".</li>
-<li><strong>Private by construction.</strong> No telemetry and no accounts; tools that must use the network only talk to hosts you name.</li>
-</ul>
-</section>
+<section id="main"><h2>Main projects</h2><ul>
+<li id="huntrange"><a href="https://github.com/TPOALOS/huntrange">huntrange</a><span>Offline blue-team range: investigate made-up incidents in realistic logs, then write detection rules graded on days you have not seen</span></li>
+<li id="hostguard"><a href="https://github.com/TPOALOS/hostguard">hostguard</a><span>Read-only hardening auditor for Linux and macOS: 76 checks, score, HTML report, drift detection, offline root audits</span></li>
+<li id="detectlite"><a href="https://github.com/TPOALOS/detectlite">detectlite</a><span>Sigma-compatible (subset) detection rule engine for local logs, with ATT&amp;CK-mapped alerts and a tested starter ruleset</span></li>
+<li id="backtestlint"><a href="https://github.com/TPOALOS/backtestlint">backtestlint</a><span>Find look-ahead bias and data leakage in Python backtest code: 15 AST-based rules, notebooks, SARIF, pre-commit and GitHub Action</span></li>
+<li id="riskmetrics"><a href="https://github.com/TPOALOS/riskmetrics">riskmetrics</a><span>Performance statistics with bootstrap intervals and multiple-testing corrections: deflated Sharpe, Holm, drawdowns</span></li>
+<li id="edgelab"><a href="https://github.com/TPOALOS/edgelab">edgelab</a><span>Trial ledger and honest edge report for trading ideas: counts every variant, tests a holdout, stresses costs</span></li>
+</ul></section>
+<section id="macos"><h2>macOS apps<small>Early previews, not notarised by Apple</small></h2><ul>
+<li id="NotchPlay"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay">NotchPlay</a><span>Shows the song that is playing around the MacBook notch, for Spotify and Apple Music</span></li>
+<li id="SpeakType"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype">SpeakType</a><span>Dictate into any app; speech is recognised on the Mac and never sent to a server</span></li>
+<li id="ClipShelf"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf">ClipShelf</a><span>The last 30 texts you copied, kept in memory only</span></li>
+<li id="StayUp"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup">StayUp</a><span>Keeps the Mac awake for a while, and stops when the battery is low</span></li>
+</ul></section>
+<section id="start"><h2>Bigger tools</h2><ul>
+<li id="portlens"><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/portlens">portlens</a><span>Defensive attack-surface scanner (nmap-style): scope guard, rate caps, banner/TLS checks, policy and scan diff</span></li>
+<li id="pcaplens"><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens">pcaplens</a><span>Pure-Python pcap/pcapng analyzer: TCP reassembly, scan/beacon/DNS-tunnel/credential detectors, CTF stream tools</span></li>
+<li id="ctfhost"><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/ctfhost">ctfhost</a><span>Dependency-free platform for hosting your own CTF: scrypt auth, CSRF, dynamic scoring, first blood, scoreboard</span></li>
+<li id="pocketledger"><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/pocketledger">pocketledger</a><span>Private, local, dependency-free personal finance ledger: bank CSV import, budgets, subscription detection, net worth, loans, HTML reports</span></li>
+</ul></section>
+<section id="ai"><h2>AI assistants and agents</h2><ul>
+<li id="cmdguard"><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard">cmdguard</a><span>Allow, ask or deny shell commands proposed by an AI agent: a safety net and PreToolUse hook for coding agents, never runs the command</span></li>
+<li id="mcpaudit"><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit">mcpaudit</a><span>Audit MCP server configs for risky settings: literal secrets, unpinned npx downloads, shells, plain-http remotes, broad file access</span></li>
+<li id="injectscan"><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan">injectscan</a><span>Find hidden instructions aimed at AI assistants: invisible Unicode (decoded), hidden HTML, comments, padded text, encoded payloads</span></li>
+<li id="ctxpack"><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack">ctxpack</a><span>Pack a project into one prompt-ready file for an AI assistant: respects .gitignore, leaves out secrets, redacts tokens, strips invisible Unicode</span></li>
+<li id="tokcount"><a href="https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount">tokcount</a><span>Estimate tokens, context-window fit and cost for prompts, files and folders, offline; you supply model sizes and prices</span></li>
+</ul></section>
+<section id="ops"><h2>Things that quietly break</h2><ul>
+<li id="backupcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck">backupcheck</a><span>Check that your backups exist, are fresh, plausible and readable: age, size drop, archive and checksum verification</span></li>
+<li id="jobwatch"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch">jobwatch</a><span>Notice when a cron job silently stops running: wrap the command, check later. Timeouts and overlap protection, no server</span></li>
+<li id="diskwatch"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch">diskwatch</a><span>Warn before a disk is full: space and inode levels, days-until-full forecast, biggest items</span></li>
+<li id="expirywatch"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch">expirywatch</a><span>Never miss an expiry date: passports, domains, certificates, insurance in one plain text file with warnings</span></li>
+<li id="certwatch"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch">certwatch</a><span>TLS certificate expiry checker for your own hosts, cron-friendly</span></li>
+<li id="cronnext"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext">cronnext</a><span>Validate and explain cron expressions and list next run times, no dependencies</span></li>
+<li id="dupefind"><a href="https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind">dupefind</a><span>Find duplicate files by content and see the reclaimable space. Report only, deletes nothing</span></li>
+</ul></section>
+<section id="privacy"><h2>Privacy and leaks</h2><ul>
+<li id="exifstrip"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip">exifstrip</a><span>See and remove hidden photo metadata (GPS, camera serial, owner) from JPEG and PNG files; keeps colour profile and rotation</span></li>
+<li id="secretscan"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan">secretscan</a><span>Dependency-free scanner for leaked secrets in files or staged git changes, with baselines</span></li>
+<li id="githook-guard"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard">githook-guard</a><span>One-command pre-commit hook that blocks secrets, .env and key files, oversized files and personal e-mail commits</span></li>
+<li id="gitidentity-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit">gitidentity-audit</a><span>Find personal e-mail addresses leaked in git history across repos (read-only, stdlib-only Python)</span></li>
+<li id="logscrub"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub">logscrub</a><span>Redact secrets, emails, IPs and tokens from logs before sharing them</span></li>
+<li id="shellhist-scrub"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub">shellhist-scrub</a><span>Find and mask passwords, tokens and credentials typed into your zsh/bash history</span></li>
+<li id="envdrift"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift">envdrift</a><span>Detect drift between .env.example and .env files without ever printing values</span></li>
+<li id="pwlint"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint">pwlint</a><span>Judge a password honestly and generate strong ones, offline: never prints or sends the password</span></li>
+<li id="pwned-local"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwned-local">pwned-local</a><span>Check passwords or SHA-1 hashes against a local HIBP-style sorted hash file with binary search, no network</span></li>
+<li id="pwhash-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/privacy/pwhash-audit">pwhash-audit</a><span>Audit shadow, htpasswd and user:hash files for weak schemes, empty passwords, reuse and bad permissions, no cracking</span></li>
+</ul></section>
+<section id="security"><h2>Security checks for your own systems</h2><ul>
+<li id="listenwatch"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch">listenwatch</a><span>See what is listening on your machine and who can reach it: flags risky exposed services and new listeners</span></li>
+<li id="sshcfg-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit">sshcfg-audit</a><span>Offline auditor for sshd_config and ssh client config with fix suggestions</span></li>
+<li id="sshkey-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit">sshkey-audit</a><span>Read-only audit of ~/.ssh: keys without passphrase, weak key types, loose permissions, risky authorized_keys</span></li>
+<li id="authlog-summary"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary">authlog-summary</a><span>Read-only SSH auth log summarizer: failed logins per IP, targeted users, odd successes</span></li>
+<li id="fimcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck">fimcheck</a><span>Simple file integrity monitor: SHA-256 baseline and change report</span></li>
+<li id="permaudit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/permaudit">permaudit</a><span>Read-only file permission auditor: world-writable, SUID, loose keys and .env files</span></li>
+<li id="headercheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/headercheck">headercheck</a><span>Grade the HTTP security headers of a site you operate, with fixes</span></li>
+<li id="jwtlint"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint">jwtlint</a><span>Offline JWT inspector that flags alg none, missing expiry and sensitive claims, without verifying signatures</span></li>
+<li id="mailtriage"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage">mailtriage</a><span>Offline e-mail header triage: SPF/DKIM/DMARC, spoofing signs, relay path and a risk verdict</span></li>
+<li id="urlcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck">urlcheck</a><span>Spot phishing signs in a URL without opening it: look-alike domains, @ tricks, obfuscated IPs</span></li>
+<li id="pathaudit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit">pathaudit</a><span>Audit your PATH for current-dir hijack, writable or foreign-owned dirs, symlinks, duplicates and shadowed commands</span></li>
+<li id="symlinkcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck">symlinkcheck</a><span>Scan a directory tree for dangling, escaping, looping and sensitive-target symlinks without following them</span></li>
+<li id="sudoers-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit">sudoers-audit</a><span>Lint sudoers files for NOPASSWD:ALL, broad rules, wildcards, shell-escape commands and risky Defaults</span></li>
+<li id="elfcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/elfcheck">elfcheck</a><span>checksec-style ELF hardening checker (PIE, NX, RELRO, canary, FORTIFY, RPATH) that never executes anything</span></li>
+<li id="iocgrep"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep">iocgrep</a><span>Scan logs and files for IOCs (IPs, CIDRs, domains, URLs, hashes), defang-aware, with file hashing and --json</span></li>
+<li id="systemd-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/security/systemd-audit">systemd-audit</a><span>Lint systemd service files offline: root services, missing sandboxing, plain-text secrets, programs in /tmp, risky capabilities</span></li>
+</ul></section>
+<section id="cloud"><h2>Cloud</h2><ul>
+<li id="planguard"><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard">planguard</a><span>Report risky Terraform plan changes before apply: destroy/replace of critical resources, open ports, public S3, encryption off</span></li>
+<li id="iamlint"><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint">iamlint</a><span>Offline linter for AWS IAM, S3, KMS and SQS policy JSON: wildcards, public principals, PassRole, privilege-escalation combos</span></li>
+<li id="apispec-lint"><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/apispec-lint">apispec-lint</a><span>Security lint of OpenAPI 3.x and Swagger 2.0 JSON specs: http servers, missing auth, weak OAuth, sensitive fields</span></li>
+<li id="zonelint"><a href="https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint">zonelint</a><span>Offline lint of BIND DNS zone files: SOA/NS sanity, CNAME conflicts, SPF/DMARC/CAA, takeover-prone targets</span></li>
+</ul></section>
+<section id="web"><h2>Web servers and e-mail</h2><ul>
+<li id="nginxcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck">nginxcheck</a><span>Lint nginx configs for TLS weaknesses, missing headers, alias traversal and proxy_pass SSRF smells</span></li>
+<li id="cookiecheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck">cookiecheck</a><span>Offline lint of Set-Cookie headers, HTTP responses and HAR files: missing flags, prefix violations, broad Domain</span></li>
+<li id="mailauth-lint"><a href="https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint">mailauth-lint</a><span>Offline linter for SPF, DMARC and DKIM DNS record text: lookup limits, weak policy, short keys</span></li>
+<li id="dmarc-report"><a href="https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report">dmarc-report</a><span>Summarise DMARC aggregate report XML (also .gz/.zip) offline: per-source alignment, failing senders, pass rate</span></li>
+</ul></section>
+<section id="files"><h2>Untrusted files</h2><ul>
+<li id="zipcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck">zipcheck</a><span>Inspect zip/tar archives for zip-slip, hostile links, special files, setuid and bombs without extracting</span></li>
+<li id="csvguard"><a href="https://github.com/TPOALOS/toolbox/tree/main/files/csvguard">csvguard</a><span>Scan CSV/TSV for spreadsheet formula injection with cell coordinates; writes an atomic sanitized copy</span></li>
+<li id="trojansrc"><a href="https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc">trojansrc</a><span>Scan source files for Trojan Source attacks: bidi controls, invisible characters, homoglyph identifiers</span></li>
+</ul></section>
+<section id="dev"><h2>Developer hygiene</h2><ul>
+<li id="repolint"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/repolint">repolint</a><span>Is this project ready to share? Offline checklist for README, licence, tracked secrets, tests, CI and broken README links</span></li>
+<li id="gha-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit">gha-audit</a><span>Offline security auditor for GitHub Actions workflows: unpinned actions, script injection, risky triggers</span></li>
+<li id="dockerfile-audit"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit">dockerfile-audit</a><span>Offline security linter for Dockerfiles: root user, unpinned images, baked-in secrets, curl|sh</span></li>
+<li id="reqpin"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin">reqpin</a><span>Supply-chain audit for pip requirements files: unpinned versions, missing hashes, typosquat lookalikes</span></li>
+<li id="npmscan"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/npmscan">npmscan</a><span>Offline audit of package.json and npm lockfiles for install scripts, git/http deps, odd registries, typosquats</span></li>
+<li id="signcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/dev/signcheck">signcheck</a><span>Audit git commit-signing hygiene: signature status, unsigned merges, identity/date mismatches, CI exit codes</span></li>
+</ul></section>
+<section id="finance"><h2>Finance</h2><ul>
+<li id="ohlcvlint"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint">ohlcvlint</a><span>Lint OHLCV price data for bad bars, duplicates, gaps, unadjusted splits, spikes and stale prices</span></li>
+<li id="costmap"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/costmap">costmap</a><span>Map net Sharpe across transaction costs and volatility regimes with no look-ahead labels</span></li>
+<li id="slipcheck"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck">slipcheck</a><span>Measure real slippage and fee cost of your fills with a bootstrap interval and check your backtest cost assumption</span></li>
+<li id="ruinsim"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim">ruinsim</a><span>Bootstrap your trade list: drawdown and risk of ruin by position size, with Kelly and block resampling</span></li>
+<li id="strategy-graveyard"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard">strategy-graveyard</a><span>Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it?</span></li>
+<li id="walkforward"><a href="https://github.com/TPOALOS/toolbox/tree/main/finance/walkforward">walkforward</a><span>Walk-forward selection test: does picking the best strategy variant on past data beat random picks out of sample?</span></li>
+</ul></section>
 </main>
-<footer>
-<p>All source on <a href="https://github.com/TPOALOS">github.com/TPOALOS</a>. Issues and pull requests are welcome. Page generated from tools.json (see <a href="https://github.com/TPOALOS/TPOALOS.github.io">build.py</a>).</p>
+<footer id="principles">
+<p>The tools check, warn and report. A clean result means nothing was found, never that something is safe.</p>
+<a href="https://github.com/TPOALOS">GitHub</a>
+<span>MIT</span>
 </footer>
+</div>
 </body>
 </html>

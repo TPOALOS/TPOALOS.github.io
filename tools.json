@@ -75,7 +75,8 @@
     "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
     "language": "Swift"
    }
-  ]
+  ],
+  "note": "Early previews, not notarised by Apple"
  },
  {
   "id": "start",

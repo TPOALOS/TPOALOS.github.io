@@ -23,10 +23,9 @@ def language(t):
     return t.get("language", "Python")
 
 
-def card(t):
+def row(t):
     n = html.escape(t["name"])
-    return ('<article class="card" id="%s"><h3><a href="%s">%s</a></h3><p>%s</p><pre><code>%s</code></pre></article>'
-            % (n, html.escape(t["url"]), n, html.escape(t["description"]), html.escape(t["install"], False)))
+    return '<li id="%s"><a href="%s">%s</a><span>%s</span></li>' % (n, html.escape(t["url"]), n, html.escape(t["description"]))
 
 
 def build(groups):
@@ -35,10 +34,10 @@ def build(groups):
     apps = len(tools) - total                       # the macOS apps are Swift and counted apart
     sections = []
     for g in groups:
-        cards = "\n".join(card(t) for t in g["tools"])
-        sections.append('<section id="%s"><h2>%s</h2><p class="blurb">%s</p><div class="grid">\n%s\n</div></section>'
-                        % (g["id"], html.escape(g["title"]), html.escape(g["blurb"]), cards))
-    nav = " ".join('<a href="#%s">%s</a>' % (g["id"], html.escape(g["title"].split(",")[0])) for g in groups)
+        rows = "\n".join(row(t) for t in g["tools"])
+        sections.append('<section id="%s"><h2>%s%s</h2><ul>\n%s\n</ul></section>'
+                        % (g["id"], html.escape(g["title"].split(",")[0]),
+                           "<small>%s</small>" % html.escape(g["note"]) if g.get("note") else "", rows))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Tools and apps by %s" % OWNER,
           "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "item": {
@@ -49,8 +48,8 @@ def build(groups):
     ld_json = json.dumps(ld, indent=1).replace("</", "<\\/")
     desc = ("%d small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, "
             "security audits, personal finance. Plus %d macOS apps in Swift. Open source, MIT licensed." % (total, apps))
-    return TEMPLATE.format(desc=html.escape(desc, True), total=total, apps=apps, nav=nav, sections="\n".join(sections),
-                           ld=ld_json, year=datetime.date.today().year, owner=OWNER, site=SITE)
+    return TEMPLATE.format(desc=html.escape(desc, True), sections="\n".join(sections),
+                           ld=ld_json, owner=OWNER, site=SITE)
 
 
 TEMPLATE = """<!doctype html>
@@ -58,61 +57,65 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TPOALOS: small, sharp command-line tools in pure Python</title>
+<title>TPOALOS</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{site}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TPOALOS: small, sharp command-line tools">
+<meta property="og:title" content="TPOALOS">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{site}">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="TPOALOS: small, sharp command-line tools">
+<meta name="twitter:title" content="TPOALOS">
 <meta name="twitter:description" content="{desc}">
 <meta name="color-scheme" content="light dark">
 <script type="application/ld+json">
 {ld}
 </script>
 <style>
-:root{{--bg:#fafaf7;--fg:#16191d;--muted:#5d646b;--card:#fff;--line:#dcded6;--accent:#0f766e;--code:#f1f3ee}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#0f1317;--fg:#e8eaed;--muted:#9aa3ad;--card:#171c22;--line:#2a3139;--accent:#5eead4;--code:#10151a}}}}
-*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}}
-a{{color:var(--accent)}}main,header,footer{{max-width:1040px;margin:0 auto;padding:0 18px}}
-header{{padding-top:56px;padding-bottom:12px}}h1{{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 10px}}
-.lead{{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 18px}}
-.facts{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}}
-.facts li{{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}}
-nav.jump{{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}}
-h2{{font-size:24px;margin:44px 0 4px}}.blurb{{color:var(--muted);margin:0 0 16px}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}}
-.card{{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}}
-.card h3{{margin:0 0 4px;font-size:18px}}.card p{{margin:0 0 10px;color:var(--muted);font-size:15px}}
-pre{{margin:0;background:var(--code);border-radius:8px;padding:8px 10px;font-size:12.5px;white-space:pre-wrap;word-break:break-all}}
-code{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
-.principles{{margin:12px 0 0;padding-left:20px}}footer{{padding-top:36px;padding-bottom:48px;color:var(--muted);font-size:14px}}
+:root{{--bg:#fcfcfb;--ink:#161616;--soft:#6b6b69;--line:#e6e6e3;color-scheme:light dark}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#0e0e0f;--ink:#ededeb;--soft:#8f8f8c;--line:#262627}}}}
+*{{box-sizing:border-box}}
+html{{scroll-padding-top:40px;-webkit-text-size-adjust:100%}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}}
+.page{{max-width:1000px;margin:0 auto;padding:0 28px}}
+a{{color:inherit;text-decoration:none}}
+a:hover{{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}}
+a:focus-visible{{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}}
+header{{padding:clamp(72px,14vw,150px) 0 clamp(56px,10vw,104px)}}
+h1{{margin:0 0 18px;font:400 clamp(44px,8vw,80px)/1 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.025em}}
+header p{{margin:0;max-width:34em;color:var(--soft);font-size:18px;text-wrap:pretty}}
+section{{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 40px;padding:26px 0 44px;border-top:1px solid var(--line)}}
+h2{{margin:0;padding-top:9px;font-size:14px;font-weight:400;line-height:1.5;color:var(--soft)}}
+h2 small{{display:block;font-size:13px;opacity:.85}}
+ul{{list-style:none;margin:0;padding:0}}
+li{{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 28px;padding:8px 0}}
+li a{{font-weight:500;overflow-wrap:anywhere}}
+li span{{color:var(--soft);font-size:15px;line-height:1.5;text-wrap:pretty}}
+li:target{{box-shadow:-16px 0 0 var(--bg),-18px 0 0 var(--ink)}}
+#main a{{font:400 23px/1.25 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.01em}}
+#main li{{padding:12px 0;align-items:baseline}}
+#main h2{{padding-top:17px}}
+footer{{display:flex;flex-wrap:wrap;gap:8px 28px;padding:30px 0 72px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}}
+footer p{{margin:0;flex:1 1 24em}}
+@media (max-width:760px){{section{{grid-template-columns:minmax(0,1fr);padding:22px 0 30px}}h2,#main h2{{padding:0 0 10px}}}}
+@media (max-width:520px){{.page{{padding:0 20px}}li,#main li{{grid-template-columns:minmax(0,1fr);gap:2px;padding:10px 0}}li:target{{box-shadow:-10px 0 0 var(--bg),-12px 0 0 var(--ink)}}}}
 </style>
 </head>
 <body>
+<div class="page">
 <header>
-<h1>Small, sharp command-line tools.</h1>
-<p class="lead">Each one solves a single real problem, in pure Python with no dependencies: nothing to install, nothing to audit, nothing that phones home. They check, warn and report; none of them attacks anything.</p>
-<ul class="facts"><li>{total} tools</li><li>{apps} macOS apps</li><li>0 dependencies</li><li>tools tested in CI on Linux</li><li>MIT</li></ul>
-<nav class="jump" aria-label="Sections">{nav}</nav>
+<h1>{owner}</h1>
+<p>Security and quant tools in plain Python, macOS apps in plain Swift. No dependencies, no telemetry.</p>
 </header>
 <main>
 {sections}
-<section id="principles">
-<h2>How they are built</h2>
-<ul class="principles">
-<li><strong>Zero dependencies.</strong> Python's standard library only.</li>
-<li><strong>Read-only by default.</strong> When a tool can change something it previews first, keeps a backup or writes a copy, and never deletes on its own.</li>
-<li><strong>Honest about limits.</strong> These are checks, not oracles: a clean result means "nothing found", never "proven safe".</li>
-<li><strong>Private by construction.</strong> No telemetry and no accounts; tools that must use the network only talk to hosts you name.</li>
-</ul>
-</section>
 </main>
-<footer>
-<p>All source on <a href="https://github.com/{owner}">github.com/{owner}</a>. Issues and pull requests are welcome. Page generated from tools.json (see <a href="https://github.com/{owner}/{owner}.github.io">build.py</a>).</p>
+<footer id="principles">
+<p>The tools check, warn and report. A clean result means nothing was found, never that something is safe.</p>
+<a href="https://github.com/{owner}">GitHub</a>
+<span>MIT</span>
 </footer>
+</div>
 </body>
 </html>
 """
