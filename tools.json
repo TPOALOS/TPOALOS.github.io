@@ -314,6 +314,12 @@
     "url": "https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep",
     "description": "Scan logs and files for IOCs (IPs, CIDRs, domains, URLs, hashes), defang-aware, with file hashing and --json",
     "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/iocgrep\""
+   },
+   {
+    "name": "systemd-audit",
+    "url": "https://github.com/TPOALOS/toolbox/tree/main/security/systemd-audit",
+    "description": "Lint systemd service files offline: root services, missing sandboxing, plain-text secrets, programs in /tmp, risky capabilities",
+    "install": "pip install \"git+https://github.com/TPOALOS/toolbox#subdirectory=security/systemd-audit\""
    }
   ]
  },
