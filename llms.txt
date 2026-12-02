@@ -13,6 +13,7 @@
 
 ## macOS apps
 
+- [Combo](https://github.com/TPOALOS/macos-custom-apps/tree/main/combo): The seven apps below in one, with one icon in the menu bar and one settings window
 - [NotchPlay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay): Shows the song that is playing around the MacBook notch, for Spotify and Apple Music
 - [SpeakType](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype): Dictate into any app; speech is recognised on the Mac and never sent to a server
 - [ClipShelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf): The last 30 texts you copied, kept in memory only

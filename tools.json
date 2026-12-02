@@ -48,6 +48,14 @@
   "blurb": "Small apps in plain Swift, as a DMG or to build yourself. Early previews, not notarised by Apple.",
   "tools": [
    {
+    "name": "Combo",
+    "icon": "icons/combo.png",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/combo",
+    "description": "The seven apps below in one, with one icon in the menu bar and one settings window",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
     "name": "NotchPlay",
     "icon": "icons/notchplay.png",
     "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay",
