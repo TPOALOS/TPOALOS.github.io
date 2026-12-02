@@ -2,8 +2,14 @@
  {
   "id": "main",
   "title": "Main projects",
-  "blurb": "Five projects with their own repositories.",
+  "blurb": "Six projects with their own repositories.",
   "tools": [
+   {
+    "name": "huntrange",
+    "url": "https://github.com/TPOALOS/huntrange",
+    "description": "Offline blue-team range: investigate made-up incidents in realistic logs, then write detection rules graded on days you have not seen",
+    "install": "pip install git+https://github.com/TPOALOS/huntrange"
+   },
    {
     "name": "hostguard",
     "url": "https://github.com/TPOALOS/hostguard",
