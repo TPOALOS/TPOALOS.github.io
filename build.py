@@ -25,7 +25,9 @@ def language(t):
 
 def row(t):
     n = html.escape(t["name"])
-    return '<li id="%s"><a href="%s">%s</a><span>%s</span></li>' % (n, html.escape(t["url"]), n, html.escape(t["description"]))
+    icon = '<img src="%s" width="44" height="44" alt="">' % html.escape(t["icon"]) if t.get("icon") else ""
+    return '<li id="%s"%s><a href="%s">%s%s</a><span>%s</span></li>' % (
+        n, ' class="app"' if icon else "", html.escape(t["url"]), icon, n, html.escape(t["description"]))
 
 
 def build(groups):
@@ -95,6 +97,9 @@ li:target{{box-shadow:-16px 0 0 var(--bg),-18px 0 0 var(--ink)}}
 #main a{{font:400 23px/1.25 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.01em}}
 #main li{{padding:12px 0;align-items:baseline}}
 #main h2{{padding-top:17px}}
+.app{{align-items:center;padding:6px 0}}
+.app a{{display:flex;align-items:center;gap:10px}}
+.app img{{flex:none;margin:-2px 0 -2px -4px}}
 footer{{display:flex;flex-wrap:wrap;gap:8px 28px;padding:30px 0 72px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}}
 footer p{{margin:0;flex:1 1 24em}}
 @media (max-width:760px){{section{{grid-template-columns:minmax(0,1fr);padding:22px 0 30px}}h2,#main h2{{padding:0 0 10px}}}}

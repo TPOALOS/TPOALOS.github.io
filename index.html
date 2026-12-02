@@ -1247,6 +1247,9 @@ li:target{box-shadow:-16px 0 0 var(--bg),-18px 0 0 var(--ink)}
 #main a{font:400 23px/1.25 ui-serif,"New York","Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.01em}
 #main li{padding:12px 0;align-items:baseline}
 #main h2{padding-top:17px}
+.app{align-items:center;padding:6px 0}
+.app a{display:flex;align-items:center;gap:10px}
+.app img{flex:none;margin:-2px 0 -2px -4px}
 footer{display:flex;flex-wrap:wrap;gap:8px 28px;padding:30px 0 72px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 footer p{margin:0;flex:1 1 24em}
 @media (max-width:760px){section{grid-template-columns:minmax(0,1fr);padding:22px 0 30px}h2,#main h2{padding:0 0 10px}}
@@ -1269,10 +1272,10 @@ footer p{margin:0;flex:1 1 24em}
 <li id="edgelab"><a href="https://github.com/TPOALOS/edgelab">edgelab</a><span>Trial ledger and honest edge report for trading ideas: counts every variant, tests a holdout, stresses costs</span></li>
 </ul></section>
 <section id="macos"><h2>macOS apps<small>Early previews, not notarised by Apple</small></h2><ul>
-<li id="NotchPlay"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay">NotchPlay</a><span>Shows the song that is playing around the MacBook notch, for Spotify and Apple Music</span></li>
-<li id="SpeakType"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype">SpeakType</a><span>Dictate into any app; speech is recognised on the Mac and never sent to a server</span></li>
-<li id="ClipShelf"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf">ClipShelf</a><span>The last 30 texts you copied, kept in memory only</span></li>
-<li id="StayUp"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup">StayUp</a><span>Keeps the Mac awake for a while, and stops when the battery is low</span></li>
+<li id="NotchPlay" class="app"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay"><img src="icons/notchplay.png" width="44" height="44" alt="">NotchPlay</a><span>Shows the song that is playing around the MacBook notch, for Spotify and Apple Music</span></li>
+<li id="SpeakType" class="app"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype"><img src="icons/speaktype.png" width="44" height="44" alt="">SpeakType</a><span>Dictate into any app; speech is recognised on the Mac and never sent to a server</span></li>
+<li id="ClipShelf" class="app"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf"><img src="icons/clipshelf.png" width="44" height="44" alt="">ClipShelf</a><span>The last 30 texts you copied, kept in memory only</span></li>
+<li id="StayUp" class="app"><a href="https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup"><img src="icons/stayup.png" width="44" height="44" alt="">StayUp</a><span>Keeps the Mac awake for a while, and stops when the battery is low</span></li>
 </ul></section>
 <section id="start"><h2>Bigger tools</h2><ul>
 <li id="portlens"><a href="https://github.com/TPOALOS/toolbox/tree/main/apps/portlens">portlens</a><span>Defensive attack-surface scanner (nmap-style): scope guard, rate caps, banner/TLS checks, policy and scan diff</span></li>
