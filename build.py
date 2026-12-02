@@ -90,7 +90,7 @@ code{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
 <header>
 <h1>Small, sharp command-line tools.</h1>
 <p class="lead">Each one solves a single real problem, in pure Python with no dependencies: nothing to install, nothing to audit, nothing that phones home. They check, warn and report; none of them attacks anything.</p>
-<ul class="facts"><li>{total} tools</li><li>0 dependencies</li><li>tested, CI on Linux and macOS</li><li>MIT</li></ul>
+<ul class="facts"><li>{total} tools</li><li>0 dependencies</li><li>tested in CI on Linux</li><li>MIT</li></ul>
 <nav class="jump" aria-label="Sections">{nav}</nav>
 </header>
 <main>
