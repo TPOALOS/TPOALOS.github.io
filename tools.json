@@ -51,7 +51,7 @@
     "name": "Combo",
     "icon": "icons/combo.png",
     "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/combo",
-    "description": "The seven apps below in one, with one icon in the menu bar and one settings window",
+    "description": "The apps below in one, with one icon in the menu bar and one settings window",
     "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
     "language": "Swift"
    },
@@ -108,6 +108,14 @@
     "icon": "icons/netmeter.png",
     "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/netmeter",
     "description": "The network speed in the menu bar, read from the counters macOS keeps",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "FineTune",
+    "icon": "icons/finetune.png",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/finetune",
+    "description": "Settings of macOS that are hard to find, with one button that undoes all changes",
     "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
     "language": "Swift"
    }

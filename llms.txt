@@ -13,7 +13,7 @@
 
 ## macOS apps
 
-- [Combo](https://github.com/TPOALOS/macos-custom-apps/tree/main/combo): The seven apps below in one, with one icon in the menu bar and one settings window
+- [Combo](https://github.com/TPOALOS/macos-custom-apps/tree/main/combo): The apps below in one, with one icon in the menu bar and one settings window
 - [NotchPlay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay): Shows the song that is playing around the MacBook notch, for Spotify and Apple Music
 - [SpeakType](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype): Dictate into any app; speech is recognised on the Mac and never sent to a server
 - [ClipShelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf): The last 30 texts you copied, kept in memory only
@@ -21,6 +21,7 @@
 - [GrabText](https://github.com/TPOALOS/macos-custom-apps/tree/main/grabtext): Draw a rectangle on the screen and copy the text in it; recognised on the Mac
 - [HuePick](https://github.com/TPOALOS/macos-custom-apps/tree/main/huepick): Pick the colour of any pixel as hex, RGB, HSL or SwiftUI, with its WCAG contrast
 - [NetMeter](https://github.com/TPOALOS/macos-custom-apps/tree/main/netmeter): The network speed in the menu bar, read from the counters macOS keeps
+- [FineTune](https://github.com/TPOALOS/macos-custom-apps/tree/main/finetune): Settings of macOS that are hard to find, with one button that undoes all changes
 
 ## Bigger tools
 
