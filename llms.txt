@@ -17,6 +17,9 @@
 - [SpeakType](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype): Dictate into any app; speech is recognised on the Mac and never sent to a server
 - [ClipShelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf): The last 30 texts you copied, kept in memory only
 - [StayUp](https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup): Keeps the Mac awake for a while, and stops when the battery is low
+- [GrabText](https://github.com/TPOALOS/macos-custom-apps/tree/main/grabtext): Draw a rectangle on the screen and copy the text in it; recognised on the Mac
+- [HuePick](https://github.com/TPOALOS/macos-custom-apps/tree/main/huepick): Pick the colour of any pixel as hex, RGB, HSL or SwiftUI, with its WCAG contrast
+- [NetMeter](https://github.com/TPOALOS/macos-custom-apps/tree/main/netmeter): The network speed in the menu bar, read from the counters macOS keeps
 
 ## Bigger tools
 

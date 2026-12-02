@@ -78,6 +78,30 @@
     "description": "Keeps the Mac awake for a while, and stops when the battery is low",
     "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
     "language": "Swift"
+   },
+   {
+    "name": "GrabText",
+    "icon": "icons/grabtext.png",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/grabtext",
+    "description": "Draw a rectangle on the screen and copy the text in it; recognised on the Mac",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "HuePick",
+    "icon": "icons/huepick.png",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/huepick",
+    "description": "Pick the colour of any pixel as hex, RGB, HSL or SwiftUI, with its WCAG contrast",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "NetMeter",
+    "icon": "icons/netmeter.png",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/netmeter",
+    "description": "The network speed in the menu bar, read from the counters macOS keeps",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
    }
   ],
   "note": "Early previews, not notarised by Apple"
