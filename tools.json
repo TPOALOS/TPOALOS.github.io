@@ -45,7 +45,7 @@
  {
   "id": "macos",
   "title": "macOS apps",
-  "blurb": "Small apps in plain Swift, as a DMG or to build yourself. Previews, except Combo. Not notarised by Apple.",
+  "blurb": "Small apps in plain Swift, as a DMG or to build yourself. Not notarised by Apple.",
   "tools": [
    {
     "name": "Combo",
@@ -120,7 +120,7 @@
     "language": "Swift"
    }
   ],
-  "note": "Previews, except Combo. Not notarised by Apple"
+  "note": "Not notarised by Apple"
  },
  {
   "id": "start",
