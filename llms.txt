@@ -1,6 +1,6 @@
 # TPOALOS
 
-> Small command-line tools in pure Python with zero dependencies. Defensive and protective only. MIT licensed.
+> Small command-line tools in pure Python with zero dependencies, defensive and protective only, and a few macOS apps in Swift. MIT licensed.
 
 ## Main projects
 
@@ -10,6 +10,13 @@
 - [backtestlint](https://github.com/TPOALOS/backtestlint): Find look-ahead bias and data leakage in Python backtest code: 15 AST-based rules, notebooks, SARIF, pre-commit and GitHub Action
 - [riskmetrics](https://github.com/TPOALOS/riskmetrics): Performance statistics with bootstrap intervals and multiple-testing corrections: deflated Sharpe, Holm, drawdowns
 - [edgelab](https://github.com/TPOALOS/edgelab): Trial ledger and honest edge report for trading ideas: counts every variant, tests a holdout, stresses costs
+
+## macOS apps
+
+- [NotchPlay](https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay): Shows the song that is playing around the MacBook notch, for Spotify and Apple Music
+- [SpeakType](https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype): Dictate into any app; speech is recognised on the Mac and never sent to a server
+- [ClipShelf](https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf): The last 30 texts you copied, kept in memory only
+- [StayUp](https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup): Keeps the Mac awake for a while, and stops when the battery is low
 
 ## Bigger tools
 

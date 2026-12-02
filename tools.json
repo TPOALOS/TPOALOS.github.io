@@ -43,6 +43,41 @@
   ]
  },
  {
+  "id": "macos",
+  "title": "macOS apps",
+  "blurb": "Small apps in plain Swift, as a DMG or to build yourself. Early previews, not notarised by Apple.",
+  "tools": [
+   {
+    "name": "NotchPlay",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/notchplay",
+    "description": "Shows the song that is playing around the MacBook notch, for Spotify and Apple Music",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "SpeakType",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/speaktype",
+    "description": "Dictate into any app; speech is recognised on the Mac and never sent to a server",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "ClipShelf",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/clipshelf",
+    "description": "The last 30 texts you copied, kept in memory only",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   },
+   {
+    "name": "StayUp",
+    "url": "https://github.com/TPOALOS/macos-custom-apps/tree/main/stayup",
+    "description": "Keeps the Mac awake for a while, and stops when the battery is low",
+    "install": "open https://github.com/TPOALOS/macos-custom-apps/releases",
+    "language": "Swift"
+   }
+  ]
+ },
+ {
   "id": "start",
   "title": "Bigger tools",
   "blurb": "Larger tools with their own documentation, kept in the toolbox repository.",

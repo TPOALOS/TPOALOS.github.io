@@ -19,6 +19,10 @@ def load():
         return json.load(fh)
 
 
+def language(t):
+    return t.get("language", "Python")
+
+
 def card(t):
     n = html.escape(t["name"])
     return ('<article class="card" id="%s"><h3><a href="%s">%s</a></h3><p>%s</p><pre><code>%s</code></pre></article>'
@@ -27,24 +31,25 @@ def card(t):
 
 def build(groups):
     tools = [t for g in groups for t in g["tools"]]
-    total = len(tools)
+    total = sum(1 for t in tools if language(t) == "Python")
+    apps = len(tools) - total                       # the macOS apps are Swift and counted apart
     sections = []
     for g in groups:
         cards = "\n".join(card(t) for t in g["tools"])
         sections.append('<section id="%s"><h2>%s</h2><p class="blurb">%s</p><div class="grid">\n%s\n</div></section>'
                         % (g["id"], html.escape(g["title"]), html.escape(g["blurb"]), cards))
     nav = " ".join('<a href="#%s">%s</a>' % (g["id"], html.escape(g["title"].split(",")[0])) for g in groups)
-    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Command-line tools by %s" % OWNER,
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Tools and apps by %s" % OWNER,
           "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "item": {
                   "@type": "SoftwareSourceCode", "name": t["name"], "description": t["description"],
-                  "codeRepository": t["url"], "programmingLanguage": "Python",
+                  "codeRepository": t["url"], "programmingLanguage": language(t),
                   "license": "https://opensource.org/licenses/MIT", "author": {"@type": "Person", "name": OWNER}}}
               for i, t in enumerate(tools)]}
     ld_json = json.dumps(ld, indent=1).replace("</", "<\\/")
     desc = ("%d small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, "
-            "security audits, personal finance. Open source, MIT licensed, tested." % total)
-    return TEMPLATE.format(desc=html.escape(desc, True), total=total, nav=nav, sections="\n".join(sections),
+            "security audits, personal finance. Plus %d macOS apps in Swift. Open source, MIT licensed." % (total, apps))
+    return TEMPLATE.format(desc=html.escape(desc, True), total=total, apps=apps, nav=nav, sections="\n".join(sections),
                            ld=ld_json, year=datetime.date.today().year, owner=OWNER, site=SITE)
 
 
@@ -90,7 +95,7 @@ code{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
 <header>
 <h1>Small, sharp command-line tools.</h1>
 <p class="lead">Each one solves a single real problem, in pure Python with no dependencies: nothing to install, nothing to audit, nothing that phones home. They check, warn and report; none of them attacks anything.</p>
-<ul class="facts"><li>{total} tools</li><li>0 dependencies</li><li>tested in CI on Linux</li><li>MIT</li></ul>
+<ul class="facts"><li>{total} tools</li><li>{apps} macOS apps</li><li>0 dependencies</li><li>tools tested in CI on Linux</li><li>MIT</li></ul>
 <nav class="jump" aria-label="Sections">{nav}</nav>
 </header>
 <main>
@@ -124,7 +129,7 @@ def main():
                  '  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n</urlset>\n' % (SITE, today))
     with open(os.path.join(HERE, "robots.txt"), "w", encoding="utf-8") as fh:
         fh.write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % SITE)
-    lines = ["# %s" % OWNER, "", "> Small command-line tools in pure Python with zero dependencies. Defensive and protective only. MIT licensed.", ""]
+    lines = ["# %s" % OWNER, "", "> Small command-line tools in pure Python with zero dependencies, defensive and protective only, and a few macOS apps in Swift. MIT licensed.", ""]
     for g in groups:
         lines += ["## %s" % g["title"], ""]
         lines += ["- [%s](%s): %s" % (t["name"], t["url"], t["description"]) for t in g["tools"]]
