@@ -49,7 +49,7 @@ def build(groups):
               for i, t in enumerate(tools)]}
     ld_json = json.dumps(ld, indent=1).replace("</", "<\\/")
     desc = ("%d small command-line tools in pure Python with zero dependencies: AI agent safety, backups, privacy, "
-            "security audits, personal finance. Plus %d macOS apps in Swift. Open source, MIT licensed." % (total, apps))
+            "security audits, personal finance, physics labs. Plus %d macOS apps in Swift. Open source, MIT licensed." % (total, apps))
     return TEMPLATE.format(desc=html.escape(desc, True), sections="\n".join(sections),
                            ld=ld_json, owner=OWNER, site=SITE)
 
